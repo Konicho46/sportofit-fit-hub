@@ -82,21 +82,25 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Sportofit — Jual Alat Fitness Commercial & Home Use Terlengkap" },
+      { title: "Sportofit — Penyedia Alat Fitness Commercial & Home Use" },
       {
         name: "description",
         content:
-          "Sportofit menyediakan alat fitness commercial dan home use terlengkap dengan harga bersaing. Dipercaya BUMN & ribuan fitness center di seluruh Indonesia.",
+          "Katalog alat fitness commercial & home use terlengkap. Sportofit X-Gym, DHZ Evost, Multi Gym, Treadmill, dan paket PAKAR PRO / PAKAR X.",
       },
       { name: "author", content: "Sportofit" },
-      { property: "og:title", content: "Sportofit — Alat Fitness Commercial & Home Use" },
+      { property: "og:title", content: "Sportofit — Penyedia Alat Fitness Commercial & Home Use" },
       {
         property: "og:description",
         content:
-          "Penyedia alat fitness terlengkap. Dipercaya BUMN & ribuan fitness center dari Aceh hingga Papua.",
+          "Katalog alat fitness commercial & home use terlengkap. Sportofit X-Gym, DHZ Evost, Multi Gym, Treadmill, dan paket PAKAR PRO / PAKAR X.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Sportofit — Penyedia Alat Fitness Commercial & Home Use" },
+      { name: "twitter:description", content: "Katalog alat fitness commercial & home use terlengkap. Sportofit X-Gym, DHZ Evost, Multi Gym, Treadmill, dan paket PAKAR PRO / PAKAR X." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5c541ae1-de39-414b-bb30-f5ccee8385b2" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5c541ae1-de39-414b-bb30-f5ccee8385b2" },
     ],
     links: [
       {
