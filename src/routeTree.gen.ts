@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as TentangKamiRouteImport } from './routes/tentang-kami'
+import { Route as SitemapRouteImport } from './routes/sitemap'
 import { Route as ProdukRouteImport } from './routes/produk'
 import { Route as HubungiKamiRouteImport } from './routes/hubungi-kami'
 import { Route as CaraPesanRouteImport } from './routes/cara-pesan'
@@ -18,6 +19,11 @@ import { Route as IndexRouteImport } from './routes/index'
 const TentangKamiRoute = TentangKamiRouteImport.update({
   id: '/tentang-kami',
   path: '/tentang-kami',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapRoute = SitemapRouteImport.update({
+  id: '/sitemap',
+  path: '/sitemap',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ProdukRoute = ProdukRouteImport.update({
@@ -46,6 +52,7 @@ export interface FileRoutesByFullPath {
   '/cara-pesan': typeof CaraPesanRoute
   '/hubungi-kami': typeof HubungiKamiRoute
   '/produk': typeof ProdukRoute
+  '/sitemap': typeof SitemapRoute
   '/tentang-kami': typeof TentangKamiRoute
 }
 export interface FileRoutesByTo {
@@ -53,6 +60,7 @@ export interface FileRoutesByTo {
   '/cara-pesan': typeof CaraPesanRoute
   '/hubungi-kami': typeof HubungiKamiRoute
   '/produk': typeof ProdukRoute
+  '/sitemap': typeof SitemapRoute
   '/tentang-kami': typeof TentangKamiRoute
 }
 export interface FileRoutesById {
@@ -61,19 +69,33 @@ export interface FileRoutesById {
   '/cara-pesan': typeof CaraPesanRoute
   '/hubungi-kami': typeof HubungiKamiRoute
   '/produk': typeof ProdukRoute
+  '/sitemap': typeof SitemapRoute
   '/tentang-kami': typeof TentangKamiRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/cara-pesan' | '/hubungi-kami' | '/produk' | '/tentang-kami'
+  fullPaths:
+    | '/'
+    | '/cara-pesan'
+    | '/hubungi-kami'
+    | '/produk'
+    | '/sitemap'
+    | '/tentang-kami'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/cara-pesan' | '/hubungi-kami' | '/produk' | '/tentang-kami'
+  to:
+    | '/'
+    | '/cara-pesan'
+    | '/hubungi-kami'
+    | '/produk'
+    | '/sitemap'
+    | '/tentang-kami'
   id:
     | '__root__'
     | '/'
     | '/cara-pesan'
     | '/hubungi-kami'
     | '/produk'
+    | '/sitemap'
     | '/tentang-kami'
   fileRoutesById: FileRoutesById
 }
@@ -82,6 +104,7 @@ export interface RootRouteChildren {
   CaraPesanRoute: typeof CaraPesanRoute
   HubungiKamiRoute: typeof HubungiKamiRoute
   ProdukRoute: typeof ProdukRoute
+  SitemapRoute: typeof SitemapRoute
   TentangKamiRoute: typeof TentangKamiRoute
 }
 
@@ -92,6 +115,13 @@ declare module '@tanstack/react-router' {
       path: '/tentang-kami'
       fullPath: '/tentang-kami'
       preLoaderRoute: typeof TentangKamiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap': {
+      id: '/sitemap'
+      path: '/sitemap'
+      fullPath: '/sitemap'
+      preLoaderRoute: typeof SitemapRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/produk': {
@@ -130,6 +160,7 @@ const rootRouteChildren: RootRouteChildren = {
   CaraPesanRoute: CaraPesanRoute,
   HubungiKamiRoute: HubungiKamiRoute,
   ProdukRoute: ProdukRoute,
+  SitemapRoute: SitemapRoute,
   TentangKamiRoute: TentangKamiRoute,
 }
 export const routeTree = rootRouteImport
