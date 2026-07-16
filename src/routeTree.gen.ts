@@ -9,10 +9,16 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as TentangKamiRouteImport } from './routes/tentang-kami'
 import { Route as ProdukRouteImport } from './routes/produk'
 import { Route as CaraPesanRouteImport } from './routes/cara-pesan'
 import { Route as IndexRouteImport } from './routes/index'
 
+const TentangKamiRoute = TentangKamiRouteImport.update({
+  id: '/tentang-kami',
+  path: '/tentang-kami',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProdukRoute = ProdukRouteImport.update({
   id: '/produk',
   path: '/produk',
@@ -33,34 +39,45 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/cara-pesan': typeof CaraPesanRoute
   '/produk': typeof ProdukRoute
+  '/tentang-kami': typeof TentangKamiRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/cara-pesan': typeof CaraPesanRoute
   '/produk': typeof ProdukRoute
+  '/tentang-kami': typeof TentangKamiRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/cara-pesan': typeof CaraPesanRoute
   '/produk': typeof ProdukRoute
+  '/tentang-kami': typeof TentangKamiRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/cara-pesan' | '/produk'
+  fullPaths: '/' | '/cara-pesan' | '/produk' | '/tentang-kami'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/cara-pesan' | '/produk'
-  id: '__root__' | '/' | '/cara-pesan' | '/produk'
+  to: '/' | '/cara-pesan' | '/produk' | '/tentang-kami'
+  id: '__root__' | '/' | '/cara-pesan' | '/produk' | '/tentang-kami'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CaraPesanRoute: typeof CaraPesanRoute
   ProdukRoute: typeof ProdukRoute
+  TentangKamiRoute: typeof TentangKamiRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/tentang-kami': {
+      id: '/tentang-kami'
+      path: '/tentang-kami'
+      fullPath: '/tentang-kami'
+      preLoaderRoute: typeof TentangKamiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/produk': {
       id: '/produk'
       path: '/produk'
@@ -89,6 +106,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CaraPesanRoute: CaraPesanRoute,
   ProdukRoute: ProdukRoute,
+  TentangKamiRoute: TentangKamiRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
