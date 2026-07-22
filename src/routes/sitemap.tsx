@@ -10,6 +10,20 @@ export const Route = createFileRoute("/sitemap")({
         content:
           "Peta situs Sportofit — daftar seluruh halaman, kategori produk, dan navigasi cepat.",
       },
+      { property: "og:title", content: "Sitemap — Sportofit" },
+      {
+        property: "og:description",
+        content:
+          "Peta situs Sportofit untuk menjelajahi halaman utama, produk, cara pesan, tentang kami, dan kontak.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Sitemap — Sportofit" },
+      {
+        name: "twitter:description",
+        content:
+          "Peta situs Sportofit untuk menjelajahi halaman utama, produk, cara pesan, tentang kami, dan kontak.",
+      },
     ],
   }),
   component: SitemapPage,

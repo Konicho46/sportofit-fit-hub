@@ -34,6 +34,20 @@ export const Route = createFileRoute("/")({
         content:
           "Katalog alat fitness commercial & home use terlengkap. Sportofit X-Gym, DHZ Evost, Multi Gym, Treadmill, dan paket PAKAR PRO / PAKAR X.",
       },
+      { property: "og:title", content: "Sportofit — Penyedia Alat Fitness Commercial & Home Use" },
+      {
+        property: "og:description",
+        content:
+          "Penyedia alat fitness commercial & home use terlengkap, dipercaya BUMN dan fitness center dari Aceh hingga Papua.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Sportofit — Penyedia Alat Fitness Commercial & Home Use" },
+      {
+        name: "twitter:description",
+        content:
+          "Penyedia alat fitness commercial & home use terlengkap, dipercaya BUMN dan fitness center dari Aceh hingga Papua.",
+      },
     ],
   }),
   component: HomePage,

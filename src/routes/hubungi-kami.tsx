@@ -19,6 +19,20 @@ export const Route = createFileRoute("/hubungi-kami")({
         content:
           "Hubungi Sportofit Surabaya (Pusat) atau Jakarta (Cabang). WhatsApp, telepon, alamat, dan form kontak online.",
       },
+      { property: "og:title", content: "Hubungi Kami — Sportofit" },
+      {
+        property: "og:description",
+        content:
+          "Kontak Sportofit Pusat Surabaya dan Cabang Jakarta untuk konsultasi alat fitness dan pemesanan.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Hubungi Kami — Sportofit" },
+      {
+        name: "twitter:description",
+        content:
+          "Kontak Sportofit Pusat Surabaya dan Cabang Jakarta untuk konsultasi alat fitness dan pemesanan.",
+      },
     ],
   }),
   component: HubungiPage,
