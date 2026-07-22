@@ -12,6 +12,20 @@ export const Route = createFileRoute("/tentang-kami")({
         content:
           "Sportofit — puluhan tahun pengalaman menyediakan alat fitness commercial & home use terlengkap, dipercaya dari Aceh hingga Sorong.",
       },
+      { property: "og:title", content: "Tentang Kami — Sportofit" },
+      {
+        property: "og:description",
+        content:
+          "Kenali perjalanan Sportofit melayani ribuan pelanggan dan mendukung industri fitness Indonesia.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Tentang Kami — Sportofit" },
+      {
+        name: "twitter:description",
+        content:
+          "Kenali perjalanan Sportofit melayani ribuan pelanggan dan mendukung industri fitness Indonesia.",
+      },
     ],
   }),
   component: TentangPage,

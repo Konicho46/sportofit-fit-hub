@@ -28,6 +28,20 @@ export const Route = createFileRoute("/cara-pesan")({
         content:
           "Panduan lengkap cara memesan alat fitness Sportofit: kontak, pembayaran, dan pengiriman ke seluruh Indonesia.",
       },
+      { property: "og:title", content: "Cara Pesan — Sportofit" },
+      {
+        property: "og:description",
+        content:
+          "Panduan kontak, pembayaran resmi, gratis ongkir area tertentu, dan cargo door-to-door Sportofit.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Cara Pesan — Sportofit" },
+      {
+        name: "twitter:description",
+        content:
+          "Panduan kontak, pembayaran resmi, gratis ongkir area tertentu, dan cargo door-to-door Sportofit.",
+      },
     ],
   }),
   component: CaraPesanPage,

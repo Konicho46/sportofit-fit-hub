@@ -20,6 +20,20 @@ export const Route = createFileRoute("/produk")({
         content:
           "Katalog lengkap alat fitness Sportofit: X-Gym, Pro Gym, DHZ Evost Fusion, Multi Gym, treadmill, sepeda commercial, dan spare part.",
       },
+      { property: "og:title", content: "Produk — Sportofit" },
+      {
+        property: "og:description",
+        content:
+          "Jelajahi katalog alat fitness Sportofit untuk home use, studio, dan kebutuhan commercial gym.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Produk — Sportofit" },
+      {
+        name: "twitter:description",
+        content:
+          "Jelajahi katalog alat fitness Sportofit untuk home use, studio, dan kebutuhan commercial gym.",
+      },
     ],
   }),
   component: ProdukPage,
