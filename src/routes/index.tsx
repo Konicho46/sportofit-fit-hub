@@ -119,10 +119,6 @@ function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/60 to-transparent" />
         <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-24 sm:px-6 md:py-32 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-40">
           <div className="max-w-2xl">
-            <Badge className="mb-6 border-white/20 bg-white/10 text-white backdrop-blur">
-              <span className="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-accent" />
-              Trusted since decades in Indonesia
-            </Badge>
             <h1 className="font-display text-4xl font-bold leading-[1.05] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
               Penyedia Alat Fitness{" "}
               <span className="text-accent">Commercial & Home Use</span>{" "}
@@ -279,28 +275,15 @@ function HomePage() {
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden rounded-3xl border border-border bg-gradient-hero p-10 text-primary-foreground shadow-elegant md:p-16">
           <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-accent/20 blur-3xl" />
-          <div className="relative grid gap-8 md:grid-cols-[1fr_auto] md:items-center">
+          <div className="relative">
             <div>
-              <Badge className="border-white/20 bg-white/10 text-white">
-                <ShieldCheck className="mr-1.5 h-3 w-3" /> Trust & Compliance
-              </Badge>
-              <h2 className="mt-4 font-display text-3xl font-bold text-white sm:text-4xl">
+              <h2 className="font-display text-3xl font-bold text-white sm:text-4xl">
                 Dipercaya oleh BUMN &amp; Instansi Pemerintah
               </h2>
               <p className="mt-3 max-w-2xl text-white/75">
                 Sportofit telah menjadi mitra resmi berbagai BUMN, TNI/Polri,
                 pemerintah daerah, universitas, dan corporate gym di Indonesia.
               </p>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {["BUMN", "TNI/POLRI", "PEMDA", "UNIVERSITAS", "KORPORAT"].map((t) => (
-                <span
-                  key={t}
-                  className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold tracking-wider text-white"
-                >
-                  {t}
-                </span>
-              ))}
             </div>
           </div>
         </div>

@@ -118,27 +118,6 @@ function TentangPage() {
         </div>
       </section>
 
-      {/* MEDIA HIGHLIGHTS */}
-      <section className="border-t border-border bg-secondary/30 py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-widest text-accent">
-            Media Highlights
-          </p>
-          <h2 className="mt-2 font-display text-3xl font-bold tracking-tight sm:text-4xl">
-            Sportofit di berbagai media
-          </h2>
-          <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
-            {["JAWA POS", "SURYA", "TRIBUN", "DETIK"].map((m) => (
-              <div
-                key={m}
-                className="grid h-24 place-items-center rounded-xl border border-border bg-background font-display text-xl font-bold tracking-widest text-muted-foreground"
-              >
-                {m}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
     </>
   );
 }

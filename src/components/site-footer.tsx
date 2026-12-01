@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Dumbbell, MapPin, Phone, MessageCircle } from "lucide-react";
+import { MapPin, Phone, MessageCircle } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
 
 export function SiteFooter() {
@@ -8,9 +8,6 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-4 lg:px-8">
         <div>
           <div className="flex items-center gap-2">
-            <span className="grid h-9 w-9 place-items-center rounded-md bg-gradient-accent text-accent-foreground">
-              <Dumbbell className="h-5 w-5" />
-            </span>
             <span className="font-display text-xl font-bold">
               Sport<span className="text-accent">o</span>fit
             </span>
@@ -80,7 +77,6 @@ export function SiteFooter() {
       <div className="border-t border-border">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-muted-foreground sm:flex-row sm:px-6 lg:px-8">
           <p>© {new Date().getFullYear()} CV Sportofit. Seluruh hak cipta dilindungi.</p>
-          <p>Made with steel &amp; sweat in Surabaya.</p>
         </div>
       </div>
     </footer>
